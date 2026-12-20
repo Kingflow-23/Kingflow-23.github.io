@@ -68,13 +68,12 @@ body.portfolio {
 .art-label span { color: var(--lime); }.label-top { left: 16%; top: 24%; }.label-right { bottom: 24%; right: 11%; }
 .art-caption { align-items: center; background: rgba(31, 40, 32, .91); border: 1px solid var(--line); border-radius: 5px; bottom: 10%; display: flex; gap: .7rem; left: 8%; padding: .65rem .8rem; position: absolute; z-index: 1; }
 .caption-mark { color: var(--lime); font-size: 1.2rem; }.art-caption span:last-child { color: #d5ddd0; font-size: .63rem; line-height: 1.35; }
-.art-index { bottom: 9%; color: #82907c; font-family: 'DM Mono', monospace; font-size: .59rem; letter-spacing: .1em; position: absolute; right: 11%; }
 .proof-strip { align-items: center; border-bottom: 1px solid var(--line); border-top: 1px solid var(--line); color: #9da69b; display: flex; flex-wrap: wrap; font-family: 'DM Mono', monospace; font-size: .68rem; gap: 1rem 2.2rem; justify-content: center; letter-spacing: .04em; padding: 1.3rem 2rem; }
 .proof-strip span::before { color: var(--lime); content: '\2733'; font-size: .65rem; margin-right: .55rem; }
 .home-directory { border-bottom: 1px solid var(--line); margin: 0 auto; max-width: var(--max); padding: 5.5rem 0 6rem; width: calc(100% - 64px); }
 .directory-heading { margin-bottom: 2rem; }.directory-heading .eyebrow { margin-bottom: .65rem; }
 .directory-heading h2 { max-width: 620px; }
-.directory-grid { border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.directory-grid { border-top: 1px solid var(--line); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
 .directory-grid a { border-bottom: 1px solid var(--line); border-right: 1px solid var(--line); display: grid; min-height: 180px; padding: 1.25rem; position: relative; text-decoration: none; transition: background .2s ease, transform .2s ease; }
 .directory-grid a:first-child { border-left: 1px solid var(--line); }
 .directory-grid a:hover { background: var(--panel-soft); transform: translateY(-3px); }
