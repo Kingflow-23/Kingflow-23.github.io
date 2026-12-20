@@ -12,12 +12,12 @@
 <body class="portfolio">
   <div id="wrapper">
     <header class="site-header">
-      <a class="wordmark" href="index.html">FH<span>.</span></a>
+      <a class="wordmark" href="index.html" aria-label="Florian Hounkpatin home"><img src="images/profile-avatar.png" alt="" /></a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="#work">Selected work</a>
         <a href="experiences.html">Experience</a>
+        <a href="projects.html">Projects</a>
+        <a href="games.html">Games</a>
         <a href="about.html">About</a>
-        <a class="nav-cta" href="mailto:florian.l.d.hounkpatin@gmail.com">Let&apos;s talk <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
@@ -28,8 +28,7 @@
           <h1>Turning complex<br />ideas into <span class="accent-text">useful AI.</span></h1>
           <p class="hero-intro">I&apos;m Florian Hounkpatin. I enjoy turning tricky problems into useful AI and data tools, from machine learning pipelines to thoughtful generative AI apps.</p>
           <div class="button-row">
-            <a class="button button-primary" href="#work">Explore selected work <span aria-hidden="true">↓</span></a>
-            <a class="button button-quiet" href="https://www.linkedin.com/in/florian-hounkpatin/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+            <a class="button button-primary" href="projects.html">View my projects <span aria-hidden="true">↗</span></a>
           </div>
           <div class="hero-meta"><span>Currently pursuing an MSc in AI &amp; Data Science</span><span class="meta-separator">•</span><span>aivancity Paris-Cachan</span></div>
         </div>
@@ -48,84 +47,22 @@
         <span>Applied machine learning</span><span>Generative AI</span><span>Data engineering</span><span>Human-centered tools</span>
       </section>
 
-      <section class="section-block" id="work">
-        <div class="section-heading">
-          <div><p class="eyebrow">A FEW THINGS I&apos;VE BUILT</p><h2>Work with a purpose.</h2></div>
-          <a class="text-link" href="projects.html">Browse all projects <span aria-hidden="true">↗</span></a>
+      <section class="home-directory" aria-labelledby="directory-title">
+        <div class="directory-heading">
+          <p class="eyebrow">EXPLORE THE PORTFOLIO</p>
+          <h2 id="directory-title">Start with what interests you.</h2>
         </div>
-        <div class="featured-grid">
-          <article class="feature-card feature-card-wide">
-            <a class="feature-image" href="experiences.html#banque-de-france" aria-label="Read the Banque de France case study">
-              <img src="images/bdf.png" alt="Banque de France project" />
-              <span class="image-index">01 / IMPACT</span>
-            </a>
-            <div class="feature-copy">
-              <div class="tag-row"><span class="tag">APPLIED AI</span><span class="tag">PUBLIC SECTOR</span></div>
-              <h3>Faster document review, with AI.</h3>
-              <p>I built and tested a zero-shot ID document classifier, then made it easier to use with a Streamlit app.</p>
-              <div class="result-row"><strong>90%</strong><span>accuracy across ~600 samples</span><strong>40%</strong><span>less review time</span></div>
-              <a class="text-link" href="experiences.html#banque-de-france">See the project story <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="feature-card">
-            <a class="feature-image" href="https://github.com/Kingflow-23/ChipScan-AI" target="_blank" rel="noopener noreferrer" aria-label="Open ChipScan-AI on GitHub">
-              <img src="images/Chipscan.png" alt="ChipScan-AI correction interface" />
-              <span class="image-index">02 / COMPUTER VISION</span>
-            </a>
-            <div class="feature-copy">
-              <div class="tag-row"><span class="tag">ACTIVE LEARNING</span><span class="tag">AZURE</span></div>
-              <h3>ChipScan-AI</h3>
-              <p>I built a tool that lets people review image segmentations, fix mistakes with help from SAM, and use those corrections to retrain the model.</p>
-              <a class="text-link" href="https://github.com/Kingflow-23/ChipScan-AI" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
-          <article class="feature-card">
-            <a class="feature-image" href="https://github.com/Kingflow-23/Association-matching" target="_blank" rel="noopener noreferrer" aria-label="Open Association Matching on GitHub">
-              <img src="images/XY.png" alt="Association funding opportunity matching project" />
-              <span class="image-index">03 / GENERATIVE AI</span>
-            </a>
-            <div class="feature-copy">
-              <div class="tag-row"><span class="tag">LOCAL LLMs</span><span class="tag">SOCIAL IMPACT</span></div>
-              <h3>Finding the right funding fit.</h3>
-              <p>With the team at X&amp;Y Corp, I helped build a tool that matches associations with relevant funding opportunities.</p>
-              <a class="text-link" href="https://github.com/Kingflow-23/Association-matching" target="_blank" rel="noopener noreferrer">Explore on GitHub <span aria-hidden="true">↗</span></a>
-            </div>
-          </article>
+        <div class="directory-grid">
+          <a href="experiences.html"><span>01</span><strong>Experience</strong><small>Professional work and collaborations</small><b aria-hidden="true">↗</b></a>
+          <a href="projects.html"><span>02</span><strong>Projects</strong><small>AI, data, and applied engineering</small><b aria-hidden="true">↗</b></a>
+          <a href="games.html"><span>03</span><strong>Games</strong><small>Game builds and personal experiments</small><b aria-hidden="true">↗</b></a>
+          <a href="about.html"><span>04</span><strong>About</strong><small>Background, education, and interests</small><b aria-hidden="true">↗</b></a>
         </div>
       </section>
 
-      <section class="experience-band">
-        <div class="experience-band-inner">
-          <p class="eyebrow">PLACES I&apos;VE WORKED</p>
-          <h2>Real constraints.<br /><span class="accent-text">Practical solutions.</span></h2>
-          <div class="company-list">
-            <div><img src="images/generali.png" alt="" /><span><strong>Generali</strong><small>Generative AI · Cognitive Factory</small></span><a href="experiences.html#generali" aria-label="Read about Generali">↗</a></div>
-            <div><img src="images/bdf.png" alt="" /><span><strong>Banque de France</strong><small>Applied AI · Document classification</small></span><a href="experiences.html#banque-de-france" aria-label="Read about Banque de France">↗</a></div>
-          </div>
-          <a class="button button-outline" href="experiences.html">More about my experience <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="band-note"><span>FROM A REAL NEED</span><b>→</b><span>TO A WORKING TOOL</span></div>
-      </section>
-
-      <section class="section-block skills-section" id="approach">
-        <div class="section-heading">
-          <div><p class="eyebrow">HOW I WORK</p><h2>Build with both sides in mind.</h2></div>
-          <p class="section-aside">For me, good engineering means understanding the people who will use a tool, making it clear, and checking that it really helps.</p>
-        </div>
-        <div class="principle-grid">
-          <article><span class="principle-number">01</span><h3>Start with the problem</h3><p>I get to know the workflow before picking a model or tool.</p></article>
-          <article><span class="principle-number">02</span><h3>Make it easy to use</h3><p>I want my work to be useful to people, not just impressive in a demo.</p></article>
-          <article><span class="principle-number">03</span><h3>Stay curious</h3><p>I test ideas, share what I learn, and make improvements as I go.</p></article>
-        </div>
-      </section>
-
-      <section class="cta-panel">
-        <div><p class="eyebrow">HAVE A CHALLENGE IN MIND?</p><h2>Let&apos;s make something<br /><span class="accent-text">meaningful.</span></h2></div>
-        <div class="cta-actions"><a class="button button-primary" href="mailto:florian.l.d.hounkpatin@gmail.com">Get in touch <span aria-hidden="true">↗</span></a><a class="text-link" href="https://github.com/Kingflow-23" target="_blank" rel="noopener noreferrer">More on GitHub <span aria-hidden="true">↗</span></a></div>
-      </section>
     </main>
+    <footer class="site-footer"><a class="wordmark" href="index.html" aria-label="Florian Hounkpatin home"><img src="images/profile-avatar.png" alt="" /></a><p>Curious by nature. Practical by design.</p><div><a href="mailto:florian.l.d.hounkpatin@gmail.com">Email</a><a href="https://github.com/Kingflow-23" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/florian-hounkpatin/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><small>© Florian Hounkpatin</small></footer>
 
-    <footer class="site-footer"><a class="wordmark" href="index.html">FH<span>.</span></a><p>Curious by nature. Practical by design.</p><div><a href="mailto:florian.l.d.hounkpatin@gmail.com">Email</a><a href="https://github.com/Kingflow-23" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/florian-hounkpatin/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><small>© Florian Hounkpatin</small></footer>
   </div>
 </body>
 </html>
