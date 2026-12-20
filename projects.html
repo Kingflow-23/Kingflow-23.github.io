@@ -1,150 +1,78 @@
 <!DOCTYPE HTML>
-<html>
+<html lang="en">
 <head>
-  <title>Florian Hounkpatin | Portfolio</title>
+  <title>Projects | Florian Hounkpatin</title>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Professional projects, AI research, prototypes, and independent experiments by Florian Hounkpatin." />
   <link rel="stylesheet" href="assets/css/main.css" />
-  <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+  <link rel="stylesheet" href="assets/css/portfolio.css" />
 </head>
-<body class="is-preload">
+<body class="portfolio">
   <div id="wrapper">
-
-    <!-- Header -->
-    <header id="header" class="alt">
-      <a href="index.html" class="logo"><strong>Florian</strong> <span>Hounkpatin</span></a>
-      <nav>
-        <a href="#menu">Menu</a>
-      </nav>
+    <header class="site-header">
+      <a class="wordmark" href="index.html">FH<span>.</span></a>
+      <nav class="site-nav" aria-label="Main navigation"><a href="index.html#work">Selected work</a><a href="experiences.html">Experience</a><a href="about.html">About</a><a class="nav-cta" href="mailto:florian.l.d.hounkpatin@gmail.com">Let&apos;s talk <span aria-hidden="true">↗</span></a></nav>
     </header>
-
-    <!-- Menu -->
-    <nav id="menu">
-      <ul class="links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="experiences.html">Experience</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="games.html">Games</a></li>
-        <li><a href="index.html#skills">Skills</a></li>
-      </ul>
-    </nav>
-
-    <!-- Banner -->
-    <section id="banner" class="major">
-      <div class="inner">
-        <header class="major">
-          <h1>Florian Hounkpatin</h1>
-          <ul class="icons">
-            <li><a href="mailto:florian.l.d.hounkpatin@gmail.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
-            <li><a href="https://github.com/Kingflow-23" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-            <li><a href="https://www.linkedin.com/in/florian-hounkpatin/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-          </ul>
-        </header>
-        <div class="content">
-          <p>Data Scientist | ML Engineer</p>
-          <ul class="actions">
-            <li><a href="#projects" class="button next scrolly">View My Projects</a></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Main -->
-    <div id="main">
-
-      <!-- About -->
-      <section id="data-intro" class="inner">
-      <header class="major" style="text-align: center;">
-        <h2>Data Science Portfolio</h2>
-      </header>
-      <p>
-        Welcome to my collection of data science experiments and solutions. Inside, you’ll find work spanning various domains, including
-        web scraping, text processing, and machine learning. My projects include clustering and classification tasks, and sentiment analysis pipelines. Each project follows a data‑driven approach—from 
-        preprocessing and exploration to modeling and evaluation—demonstrating practical skills in turning raw information into 
-        meaningful insights. Dive in to explore methodologies, code, and results that showcase my passion for solving real‑world 
-        problems with AI and analytics.
-      </p>
-    </section>
-
-      <!-- Projects -->
-      <section id="projects" class="tiles">
-        <article style="text-align: center;">
-          <span class="image"><img src="images/Chipscan.png" alt="ChipScan-AI" /></span>
-          <header class="major">
-            <h3><a href="https://github.com/Kingflow-23/ChipScan-AI" class="link" target="_blank">ChipScan-AI</a></h3>
-            <p>An interactive human-in-the-loop correction system for object detection and segmentation.</p>
-          </header>
-        </article>
-        <article style="text-align: center;">
-          <span class="image"><img src="images/LLM_Assisted.png" alt="LLM-Assisted-Mutation" /></span>
-          <header class="major">
-            <h3><a href="https://github.com/Kingflow-23/LLM-Assisted-Mutation" class="link" target="_blank">LLM-Assisted-Mutation</a></h3>
-            <p>a Streamlit-based interface to evaluate the robustness of local Large Language Models (LLMs) against jailbreaks and prompt injection attacks.</p>
-          </header> 
-        </article>
-        <article style="text-align: center;">
-          <span class="image"><img src="images/aiia.png" alt="AI related Article Detector" /></span>
-          <header class="major">
-            <h3><a href="https://github.com/Kingflow-23/AI-related-article-detector" class="link" target="_blank">AI related Article Detector</a></h3>
-            <p>Create a simple system that determines whether an article is related to AI or not using web scraping, text representation, and a classifier.</p>
-          </header>
-        </article>
-		    <article style="text-align: center;">
-          <span class="image"><img src="images/sentiment_analysis.png" alt="Sentiment Analysis" /></span>
-          <header class="major">
-            <h3><a href="https://github.com/Kingflow-23/Sentiment-Analysis-project" class="link" target="_blank">Sentiment Analysis</a></h3>
-            <p>BERT-based classification pipeline with CLI, Streamlit & FastAPI deployment</p>
-          </header>
-        </article>
-        <article style="text-align: center;">
-          <span class="image"><img src="images/Expense.png" alt="Expense Tracker" /></span>
-          <header class="major">
-            <h3><a href="https://github.com/Kingflow-23/Expense-Tracker" class="link" target="_blank">Expense Tracker</a></h3>
-            <p>A personal finance tracker where users can log and categorize their expenses.</p>
-          </header>
-        </article>
-		    <article style="text-align: center;">
-          <span class="image"><img src="images/Wiki.png" alt="Wikipedia Topic Clustering" /></span>
-          <header class="major">
-            <h3><a href="https://github.com/Kingflow-23/wikipedia-topic-clustering" class="link" target="_blank">Wikipedia Topic Clustering</a></h3>
-            <p>Scrapes Wikipedia text, applies TF‑IDF vectorization, then clusters and visualizes topics with KMeans and UMAP.</p>
-          </header>
-        </article>
-        <article style="text-align: center;">
-          <span class="image"><img src="images/pyqt.png" alt="Quick PyQt Projects" /></span>
-          <header class="major">
-            <h3><a href="https://github.com/Kingflow-23/Quick-PyQt-projects" class="link" target="_blank">Quick PyQt Projects</a></h3>
-            <p>A repository containing quick PyQt projects.</p>
-          </header>
-        </article>
+    <main>
+      <section class="page-hero">
+        <p class="eyebrow"><span class="status-dot"></span> PROJECT INDEX · SELECTED WORK</p>
+        <h1>Work, experiments<br />&amp; <span class="accent-text">happy detours.</span></h1>
+        <p>Here are a few things I&apos;ve worked on, from real-world AI projects to research and weekend experiments. Each one taught me something new.</p>
+        <div class="page-hero-links"><a href="#professional">Professional &amp; product</a><a href="#research">AI &amp; data</a><a href="#explorations">In progress</a><a href="games.html">Games &amp; play ↗</a></div>
       </section>
 
-    <!-- Footer -->
-    <footer id="footer">
-      <div class="inner">
-        <ul class="icons">
-          <li><a href="mailto:florian.l.d.hounkpatin@gmail.com" class="icon solid alt fa-envelope"><span class="label">Email</span></a></li>
-          <li><a href="https://github.com/Kingflow-23" class="icon brands alt fa-github"><span class="label">GitHub</span></a></li>
-          <li><a href="https://www.linkedin.com/in/florian-hounkpatin/" class="icon brands alt fa-linkedin"><span class="label">LinkedIn</span></a></li>
-        </ul>
-        <ul class="copyright">
-          <li>&copy; Florian Hounkpatin</li>
-		  <li>&copy; Kingflow-23</li>
-          <li>Design: <a href="https://html5up.net">HTML5 UP</a></li>
-        </ul>
-      </div>
-    </footer>
+      <section class="project-section" id="professional">
+        <div class="section-heading"><div><p class="eyebrow">01 / APPLIED WORK</p><h2>AI for real work.</h2></div><p class="section-aside">These projects started with a real need and a chance to make someone&apos;s work a little easier.</p></div>
+        <div class="project-grid">
+          <article class="project-card project-card-featured">
+            <div class="project-art project-art-bdf"><span>01 / IMPACT</span><strong>Less manual<br />review. More<br />useful signal.</strong><i>90%</i></div>
+            <div class="project-card-copy"><div class="tag-row"><span class="tag">BANQUE DE FRANCE</span><span class="tag">APPLIED AI</span></div><h3>Identity document classification</h3><p>I tested different zero-shot models and thresholds, reaching 90% accuracy across around 600 samples. The Streamlit app helped cut review time by 40%.</p><a class="text-link" href="experiences.html#banque-de-france">Read the case study <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art-chip"><img src="images/Chipscan.png" alt="" /><span>HUMAN-IN-THE-LOOP · COMPUTER VISION</span></div>
+            <div class="project-card-copy"><div class="tag-row"><span class="tag">YOLO</span><span class="tag">SAM</span><span class="tag">AZURE</span></div><h3>ChipScan-AI</h3><p>I built a review tool for object detection and segmentation. People can correct mistakes, refine masks with SAM, and feed those fixes into model retraining.</p><a class="text-link" href="https://github.com/Kingflow-23/ChipScan-AI" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art-match"><img src="images/XY.png" alt="" /><span>LOCAL MODELS · SOCIAL IMPACT</span></div>
+            <div class="project-card-copy"><div class="tag-row"><span class="tag">X&amp;Y CORP</span><span class="tag">SEMANTIC SEARCH</span></div><h3>Association Matching</h3><p>I worked with a team to organize funding opportunities and match them with associations that could use them, using local language models.</p><a class="text-link" href="https://github.com/Kingflow-23/Association-matching" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art-sonic"><img src="images/sonic.png" alt="" /><span>GENERATIVE LEVEL DESIGN</span></div>
+            <div class="project-card-copy"><div class="tag-row"><span class="tag">ISART DIGITAL</span><span class="tag">GAN</span><span class="tag">UNITY</span></div><h3>Sonic GAN</h3><p>With ISART Digital Paris, I adapted a TOAD-GAN approach to generate more than 100 2D Sonic-style levels and brought them into Unity.</p><a class="text-link" href="https://github.com/vsx23733/SONIC-GAN" target="_blank" rel="noopener noreferrer">View project <span aria-hidden="true">↗</span></a></div>
+          </article>
+          <article class="project-card">
+            <div class="project-art project-art-generali"><img src="images/generali.png" alt="Generali" /><span>GENERATIVE AI · INTERNAL TOOLS</span></div>
+            <div class="project-card-copy"><div class="tag-row"><span class="tag">GENERALI</span><span class="tag">COGNITIVE FACTORY</span></div><h3>Generative AI for internal workflows</h3><p>At Generali&apos;s Cognitive Factory, I used Python to build generative AI tools aimed at making internal processes work better.</p><a class="text-link" href="experiences.html#generali">Experience details <span aria-hidden="true">↗</span></a></div>
+          </article>
+        </div>
+      </section>
 
+      <section class="project-section section-muted" id="research">
+        <div class="section-heading"><div><p class="eyebrow">02 / RESEARCH &amp; MACHINE LEARNING</p><h2>Questions I wanted to explore.</h2></div><p class="section-aside">I like building things carefully, checking the results, and being honest about what they can and can&apos;t tell us.</p></div>
+        <div class="project-grid project-grid-compact">
+          <article class="project-card compact-card"><div class="project-art project-art-eeg"><span>EEG × ML</span><b>DEAP</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">BENCHMARKING</span><span class="tag">SIGNAL PROCESSING</span></div><h3>DEAP EEG architecture benchmark</h3><p>I built a reproducible way to compare models for valence and arousal, using the same features, data splits, and evaluation for each.</p><a class="text-link" href="https://github.com/Kingflow-23/EEG-Benchmark-on-DEAP-dataset" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-seed"><span>AFFECTIVE COMPUTING</span><b>SEED</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">EEG</span><span class="tag">RESEARCH</span></div><h3>Brain signals &amp; affective computing</h3><p>I explored whether EEG signals could help classify emotions, using both traditional machine learning and deep learning.</p><a class="text-link" href="https://github.com/Kingflow-23/Exploring-Brain-Signals-and-Affective-Computing-for-Neuromarketing" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-sentiment"><span>NLP · BERT</span><b>3 + 5</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">NLP</span><span class="tag">FASTAPI</span><span class="tag">STREAMLIT</span></div><h3>Sentiment Analysis Pipeline</h3><p>I built a BERT model that can sort feedback into either three or five sentiment categories, with a CLI, web app, and API.</p><a class="text-link" href="https://github.com/Kingflow-23/Sentiment-Analysis-project" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-signs"><span>43 CLASSES</span><b>93.01%</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">COMPUTER VISION</span><span class="tag">STREAMLIT</span></div><h3>Traffic sign recognition</h3><p>I trained and tuned a CNN to recognize 43 types of traffic signs, then built an interactive demo. The project reports 93.01% accuracy on its test set.</p><a class="text-link" href="https://github.com/Kingflow-23/GTSRB---German-Traffic-Sign-Recognition-Benchmark" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-article"><span>WEB → TEXT → MODEL</span><b>AI?</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">DATA PIPELINE</span><span class="tag">CLASSIFICATION</span></div><h3>AI-related article detector</h3><p>I made a simple pipeline that collects article text and predicts whether an article is about AI.</p><a class="text-link" href="https://github.com/Kingflow-23/AI-related-article-detector" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-wiki"><span>TF-IDF · KMEANS</span><b>WIKI</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">UNSUPERVISED LEARNING</span><span class="tag">UMAP</span></div><h3>Wikipedia topic clustering</h3><p>I grouped Wikipedia articles by topic, then made a simple visualization to see how those groups relate to one another.</p><a class="text-link" href="https://github.com/Kingflow-23/wikipedia-topic-clustering" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-expense"><span>TRACK · CATEGORIZE</span><b>€</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">FASTAPI</span><span class="tag">SQLALCHEMY</span></div><h3>Expense Tracker</h3><p>I put together a small finance app for recording and sorting everyday expenses.</p><a class="text-link" href="https://github.com/Kingflow-23/Expense-Tracker" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+        </div>
+      </section>
+
+      <section class="project-section" id="explorations">
+        <div class="section-heading"><div><p class="eyebrow">03 / BUILDING &amp; LEARNING</p><h2>Ideas I&apos;m still figuring out.</h2></div><p class="section-aside">These are personal learning projects. A couple are still just a starting point, and I&apos;ve labelled them that way.</p></div>
+        <div class="project-grid project-grid-compact">
+          <article class="project-card compact-card"><div class="project-art project-art-repwise"><span>LOCAL MULTI-AGENT AI</span><b>REPWISE</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">LEARNING PROTOTYPE</span><span class="tag">RAG</span></div><h3>RepWise</h3><p>I&apos;m building a local fitness assistant that uses specialist agents and trusted source material. It asks for approval before taking action, and it isn&apos;t a medical or coaching service.</p><a class="text-link" href="https://github.com/Kingflow-23/RepWise" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-medflow"><span>CLINICIAN-SUPERVISED</span><b>MED<br />FLOW</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">EARLY-STAGE SCAFFOLD</span><span class="tag">HEALTH AI</span></div><h3>MedFlow AI</h3><p>I&apos;m exploring an assistant that could draft consultation notes for a clinician to review. The repository is still a scaffold, so the workflow isn&apos;t built yet.</p><a class="text-link" href="https://github.com/Kingflow-23/MedFlow-AI" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+          <article class="project-card compact-card"><div class="project-art project-art-knight"><span>SOCRATIC CHESS TUTOR</span><b>KNIGHT<br />NUDGE</b></div><div class="project-card-copy"><div class="tag-row"><span class="tag">EARLY-STAGE SCAFFOLD</span><span class="tag">EDTECH</span></div><h3>KnightNudge</h3><p>I&apos;m sketching out a chess tutor that nudges players with questions and hints instead of giving away the answer. The app itself isn&apos;t built yet.</p><a class="text-link" href="https://github.com/Kingflow-23/KnightNudge" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a></div></article>
+        </div>
+      </section>
+
+      <section class="cta-panel compact-cta"><div><p class="eyebrow">THE CODE IS OPEN</p><h2>Curious about<br /><span class="accent-text">the details?</span></h2></div><div class="cta-actions"><a class="button button-primary" href="https://github.com/Kingflow-23" target="_blank" rel="noopener noreferrer">Visit my GitHub <span aria-hidden="true">↗</span></a><a class="text-link" href="games.html">Browse my games &amp; side projects <span aria-hidden="true">↗</span></a></div></section>
+    </main>
+    <footer class="site-footer"><a class="wordmark" href="index.html">FH<span>.</span></a><p>Curious by nature. Practical by design.</p><div><a href="mailto:florian.l.d.hounkpatin@gmail.com">Email</a><a href="https://github.com/Kingflow-23" target="_blank" rel="noopener noreferrer">GitHub</a><a href="https://www.linkedin.com/in/florian-hounkpatin/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div><small>© Florian Hounkpatin</small></footer>
   </div>
-
-  <!-- Scripts -->
-  <script src="assets/js/jquery.min.js"></script>
-  <script src="assets/js/jquery.scrolly.min.js"></script>
-  <script src="assets/js/jquery.scrollex.min.js"></script>
-  <script src="assets/js/browser.min.js"></script>
-  <script src="assets/js/breakpoints.min.js"></script>
-  <script src="assets/js/util.js"></script>
-  <script src="assets/js/main.js"></script>
 </body>
 </html>
