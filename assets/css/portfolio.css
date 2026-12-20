@@ -153,9 +153,8 @@ body.portfolio {
 .project-art-chip > span, .project-art-match > span, .project-art-sonic > span, .game-art-stealth > span, .game-art-alien > span, .game-art-arpg > span, .game-art-chess > span, .game-art-culture > span, .game-art-fun > span { margin-top: auto; }
 .project-art-bdf { background: radial-gradient(circle at 85% 22%, rgba(213, 244, 126, .4), transparent 27%), linear-gradient(135deg, #23352a, #17231d 58%, #131916); }
 .project-art-bdf > i { align-self: flex-end; color: rgba(211, 242, 122, .9); font-family: 'Manrope', sans-serif; font-size: 1.5rem; font-style: normal; font-weight: 700; position: absolute; right: 1rem; top: 40%; }
-.project-art-generali { align-items: center; background: linear-gradient(145deg, #f3f5ef, #dce5d2); justify-content: center; }
-.project-art-generali img { height: 72px; object-fit: contain; opacity: 1; position: static; width: 165px; }
-.project-art-generali > span { align-self: flex-start; color: #52604d; margin-top: auto; }
+.project-art-generali { background: #202b23; }
+.project-art-generali > span { margin-top: auto; }
 .project-art-eeg { background: radial-gradient(ellipse at 65% 47%, rgba(216, 152, 100, .55), transparent 30%), linear-gradient(135deg, #40332e, #252323); }
 .project-art-eeg::before, .project-art-seed::before { border: 1px solid rgba(255,255,255,.2); border-radius: 50%; content: ''; height: 65%; position: absolute; right: -3%; top: 18%; width: 65%; }
 .project-art-seed { background: radial-gradient(ellipse at 73% 50%, rgba(195, 115, 124, .52), transparent 32%), linear-gradient(135deg, #36262c, #222226); }
@@ -175,6 +174,15 @@ body.portfolio {
 .compact-card h3 { font-size: 1.1rem; }
 .compact-card .project-card-copy > p { font-size: .76rem; }
 .compact-cta { margin-top: 1rem; }
+.credential-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.credential-card { background: var(--panel); border: 1px solid var(--line); border-top: 2px solid rgba(211, 242, 122, .5); border-radius: 5px; display: flex; flex-direction: column; min-height: 250px; padding: 1.5rem; }
+.credential-card h2 { font-size: 1.35rem; margin: .75rem 0 .4rem; }
+.credential-issuer { color: var(--muted) !important; font-size: .85rem; }
+.credential-date { color: var(--dim); font-family: 'DM Mono', monospace; font-size: .65rem; margin-top: 1.1rem !important; }
+.credential-id { color: var(--muted); font-size: .72rem; margin-top: .55rem !important; overflow-wrap: anywhere; }
+.credential-id strong { color: var(--ink); font-weight: 600; }
+.credential-card .tag-row { margin-top: .9rem; }
+.credential-card .text-link { margin-top: auto; padding-top: 1.25rem; }
 
 .career-section { display: grid; gap: 1.2rem; grid-template-columns: 58px minmax(0, 1fr); margin: 0 auto; max-width: 900px; padding: 2.5rem 0 0; scroll-margin-top: 2rem; width: calc(100% - 64px); }
 .career-marker { align-items: center; display: flex; flex-direction: column; gap: .85rem; }
@@ -192,7 +200,7 @@ body.portfolio {
 .collab-section { padding-top: 5.5rem; }.collab-grid { display: grid; gap: 1rem; grid-template-columns: repeat(2, 1fr); }.collab-grid article { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 1.5rem; }.collab-icon { color: var(--lime); font-size: 1.2rem; }.collab-grid .eyebrow { margin: 1rem 0 .4rem; }.collab-grid h3 { margin-top: .2rem; }.collab-grid article > p:not(.eyebrow) { color: var(--muted) !important; font-size: .81rem; margin-bottom: 1rem; }
 
 .about-story { display: grid; gap: 4rem; grid-template-columns: 1fr 1fr; }.about-story h2 { font-size: clamp(1.9rem, 3.3vw, 2.8rem); }.about-prose { display: flex; flex-direction: column; gap: 1.1rem; }.about-prose p { color: var(--muted) !important; font-size: .9rem; line-height: 1.8; }.about-prose .text-link { margin-top: .35rem; }
-.education-list { border-top: 1px solid var(--line); }.education-list article { align-items: center; border-bottom: 1px solid var(--line); display: grid; gap: 1.5rem; grid-template-columns: 65px 1fr 80px; padding: 1.4rem 0; }.education-year { color: var(--lime); font-family: 'DM Mono', monospace; font-size: .7rem; }.education-list h3 { font-size: 1rem; margin: 0 0 .35rem; }.education-list p { color: var(--muted) !important; font-size: .8rem; margin-bottom: .65rem; }.education-list img { background: #fff; border-radius: 4px; height: 56px; object-fit: contain; padding: 5px; width: 70px; }
+.education-list { border-top: 1px solid var(--line); }.education-list article { align-items: center; border-bottom: 1px solid var(--line); display: grid; gap: 1.5rem; grid-template-columns: 65px 1fr 80px; padding: 1.4rem 0; }.education-year { color: var(--lime); font-family: 'DM Mono', monospace; font-size: .7rem; }.education-list h3 { font-size: 1rem; margin: 0 0 .35rem; }.education-list h3 a { text-decoration: none; }.education-list p { color: var(--muted) !important; font-size: .8rem; margin-bottom: .65rem; }.education-list img { background: #fff; border-radius: 4px; height: 56px; object-fit: contain; padding: 5px; width: 70px; }
 .outside-section { align-items: center; background: #1a211b; border-bottom: 1px solid var(--line); border-top: 1px solid var(--line); display: grid; gap: 3rem; grid-template-columns: .8fr 1.2fr; padding: 4rem max(32px, calc((100vw - var(--max)) / 2)); }.outside-section h2 { font-size: clamp(2rem, 3vw, 2.7rem); margin: .6rem 0; }.outside-section > div:first-child > p:last-child { color: var(--muted) !important; font-size: .83rem; max-width: 330px; }.interest-grid { display: grid; gap: .55rem; grid-template-columns: repeat(3, 1fr); }.interest-grid article { background: rgba(255,255,255,.035); border: 1px solid var(--line); border-radius: 4px; display: flex; flex-direction: column; min-height: 100px; padding: .75rem; }.interest-grid article > span { color: var(--lime); font-size: 1rem; }.interest-grid strong { font-size: .78rem; margin-top: .25rem; }.interest-grid small { color: var(--dim); font-size: .62rem; }
 .game-art-stealth { background-color: #292a1f; }.game-art-alien { background-color: #303638; }.game-art-arpg { background-color: #312e3d; }.game-art-chess { background-color: #313329; }.game-art-culture { background-color: #3a3027; }.game-art-fun { background-color: #29373a; }
 
@@ -221,6 +229,7 @@ body.portfolio {
   .site-footer { gap: .7rem; grid-template-columns: auto 1fr; padding: 1.2rem 0; width: calc(100% - 40px); }.site-footer > div { gap: .85rem; grid-column: 1 / 2; }.site-footer small { grid-column: 2; grid-row: 2; justify-self: end; }.site-footer p { justify-self: end; text-align: right; }
   .page-hero { padding: 4.5rem 0 2.5rem; width: calc(100% - 40px); }.page-hero h1 { font-size: clamp(3rem, 12vw, 4.8rem); }.page-hero > p:not(.eyebrow) { font-size: .9rem; }
   .section-muted > .section-heading, .section-muted > .project-grid { width: calc(100% - 40px); }.project-card-featured .project-art { min-height: 215px; }.project-card-featured .project-card-copy { padding: 1.2rem; }
+  .credential-grid { grid-template-columns: 1fr; }
   .career-section { gap: .6rem; grid-template-columns: 37px minmax(0, 1fr); padding-top: 1.6rem; width: calc(100% - 32px); }.career-card { gap: 1.1rem; grid-template-columns: 1fr; padding: 1.2rem; }.career-company { align-items: center; flex-direction: row; }.career-company img { height: 48px; width: 76px; }.career-content h2 { font-size: 1.3rem; }.metric-pair { gap: 1.2rem; }
   .about-story { gap: 1.5rem; grid-template-columns: 1fr; }.education-list article { gap: .8rem; grid-template-columns: 45px 1fr 55px; }.education-list img { height: 45px; width: 52px; }.outside-section { gap: 1.5rem; grid-template-columns: 1fr; padding: 3rem 20px; }.interest-grid { grid-template-columns: repeat(2, 1fr); }
 }
